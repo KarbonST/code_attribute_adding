@@ -42,7 +42,7 @@ public class FixClass {
     public static byte[] fix(byte[] input) {
         ClassReader cr = new ClassReader(input);
 
-        ClassWriter cw = new ClassWriter(cr, COMPUTE_FRAMES | COMPUTE_MAXS);
+        ClassWriter cw = new ClassWriter(ClassWriter.COMPUTE_FRAMES | ClassWriter.COMPUTE_MAXS);
 
         cr.accept(cw, ClassReader.EXPAND_FRAMES);
 

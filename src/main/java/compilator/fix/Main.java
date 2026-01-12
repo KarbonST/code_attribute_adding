@@ -7,7 +7,7 @@ import java.nio.file.Path;
 import static compilator.fix.FixClass.fix;
 
 public class Main {
-    static void main(String[] args){
+    public static void main(String[] args){
         byte[] in = null;
 
         try {
